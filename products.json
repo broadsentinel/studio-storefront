@@ -1,0 +1,613 @@
+{
+  "studio": {
+    "name": "ZeroFluff",
+    "tagline": "No 12-hour courses. No monthly rent. Practical systems, visual micro-courses, and toolkits you buy once and use for years.",
+    "currencyRateNote": "USD to INR estimates use ~₹85/USD (excludes local GST/FX fees).",
+    "leadMagnet": {
+      "id": "lead-cheatsheet",
+      "title": "ZeroRent AI 2026 Hardware-to-Model Cheat Sheet (PDF)",
+      "subtitle": "A one-page printable reference mapping laptop RAM, Apple Silicon unified memory, and GPU VRAM to the fastest open-weight models you can actually run locally.",
+      "format": "1-Page Print-Ready PDF + Quick Spec Card",
+      "priceInr": 0,
+      "priceUsd": 0,
+      "ctaLabel": "Download Free Cheat Sheet",
+      "url": "REPLACE_WITH_FREE_LEAD_URL",
+      "sampleRows": [
+        { "hardware": "8 GB RAM (CPU / iGPU)", "tier": "Light Daily", "model": "3B–4B Q4_K_M", "useCase": "Summaries, drafts, offline chat" },
+        { "hardware": "16 GB Unified / RAM", "tier": "Sweet Spot", "model": "7B–14B Q4_K_M", "useCase": "Coding, RAG docs, local agents" },
+        { "hardware": "24–32 GB VRAM / M-Pro", "tier": "Studio Desk", "model": "27B–32B Q4_K_M", "useCase": "Heavy refactors, reasoning, evals" }
+      ]
+    },
+    "subscriptions": [
+      { "id": "chatgpt-plus", "name": "ChatGPT Plus", "category": "General AI", "monthlyUsd": 20, "monthlyInr": 1700, "defaultSelected": true },
+      { "id": "claude-pro", "name": "Claude Pro", "category": "Writing & Code", "monthlyUsd": 20, "monthlyInr": 1700, "defaultSelected": true },
+      { "id": "cursor-pro", "name": "Cursor Pro", "category": "AI Code Editor", "monthlyUsd": 20, "monthlyInr": 1700, "defaultSelected": true },
+      { "id": "elevenlabs", "name": "ElevenLabs Starter", "category": "Voice & Audio", "monthlyUsd": 11, "monthlyInr": 935, "defaultSelected": false },
+      { "id": "notion-ai", "name": "Notion AI", "category": "Notes & Docs", "monthlyUsd": 10, "monthlyInr": 850, "defaultSelected": false },
+      { "id": "perplexity-pro", "name": "Perplexity Pro", "category": "Search & Research", "monthlyUsd": 20, "monthlyInr": 1700, "defaultSelected": false }
+    ]
+  },
+  "tracks": [
+    "All",
+    "AI & Automation",
+    "STEM & Exams",
+    "Career & Life OS",
+    "Maker & Gaming"
+  ],
+  "products": [
+    {
+      "id": "zerorent-ai",
+      "name": "ZeroRent AI",
+      "track": "AI & Automation",
+      "status": "live",
+      "featured": true,
+      "badge": "Flagship Release v1.0",
+      "tagline": "Replace recurring AI subscriptions with a fast, private, offline AI stack tuned to the laptop you already own.",
+      "format": "Offline HTML Course + PDF + XLSX + Configs",
+      "duration": "90-min hands-on build",
+      "priceInr": 799,
+      "priceUsd": 19,
+      "zipName": "ZeroRent-AI-v1.0.zip",
+      "zipSize": "48 MB",
+      "baseVotes": 0,
+      "checkout": {
+        "inrUrl": "REPLACE_WITH_INR_CHECKOUT",
+        "usdUrl": "REPLACE_WITH_USD_CHECKOUT",
+        "inrLabel": "Buy with UPI",
+        "usdLabel": "International Card"
+      },
+      "deliverables": [
+        "Offline interactive micro-course (runs in any browser, no login)",
+        "35-page visual playbook PDF with RAM/VRAM selection flowcharts",
+        "Hardware & Savings Excel Matrix + plug-and-play config pack"
+      ],
+      "spotlightComponents": [
+        { "code": "01", "file": "course/index.html", "title": "Offline Interactive Course", "detail": "Step-by-step setup labs with copyable terminal commands and visual checks." },
+        { "code": "02", "file": "ZeroRent-Playbook-35p.pdf", "title": "35-Page Visual Playbook PDF", "detail": "Quantization, context windows, local RAG, and subscription cutover maps." },
+        { "code": "03", "file": "Hardware-Savings-Matrix.xlsx", "title": "Hardware & Savings Excel Matrix", "detail": "Plug in your laptop specs and current bills to get exact model recommendations." },
+        { "code": "04", "file": "configs/", "title": "Plug-and-Play Config Pack", "detail": "Pre-tuned Modelfiles, IDE local-endpoint JSONs, and offline voice presets." }
+      ],
+      "modules": [
+        { "title": "Audit Your Monthly AI Rent", "length": "10 min", "summary": "Identify which subscriptions can move local today and which tasks stay on free/pay-as-you-go APIs." },
+        { "title": "Match Models to Your Actual Hardware", "length": "15 min", "summary": "Read RAM bandwidth, VRAM ceilings, and Q4/Q5 quantization without buying a new GPU." },
+        { "title": "Install Your Core Offline Engine", "length": "20 min", "summary": "Set up a clean single-command local runtime on Windows, macOS, or Linux with zero clutter." },
+        { "title": "Wire Local Coding & Writing Assistants", "length": "20 min", "summary": "Connect VS Code autocomplete, chat, and inline diffs directly to your offline endpoint." },
+        { "title": "Private PDF & Notes Search (Local RAG)", "length": "15 min", "summary": "Chat with textbooks, contracts, and local folders with zero cloud uploads." },
+        { "title": "Bonus: Offline Voice & Maintenance Script", "length": "10 min", "summary": "Speech-to-text dictation presets and a one-line updater so models stay current." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "course/index.html + assets/ (fully offline, zero CDN calls)",
+        "playbook/ZeroRent-AI-Visual-Playbook-35p.pdf",
+        "calculator/Hardware-and-Savings-Matrix.xlsx",
+        "configs/ollama-modelfiles/ (coding, writing, fast-chat)",
+        "configs/vscode-continue-template.json",
+        "configs/whisper-local-dictation.md",
+        "cheatsheets/2026-Hardware-to-Model-Sheet.pdf",
+        "scripts/update-models.ps1 & update-models.sh",
+        "CHANGELOG-v1.0.txt"
+      ]
+    },
+    {
+      "id": "prompt-to-pipeline-autolab",
+      "name": "Prompt-to-Pipeline AutoLab",
+      "track": "AI & Automation",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Automation",
+      "tagline": "Turn messy repeat prompts into deterministic, tested scripts and webhook pipelines you run on demand.",
+      "format": "Micro-Course + Workflow Blueprints",
+      "duration": "75-min build kit",
+      "priceInr": 999,
+      "priceUsd": 24,
+      "zipName": "Prompt-to-Pipeline-AutoLab-v1.0.zip",
+      "zipSize": "32 MB",
+      "baseVotes": 64,
+      "deliverables": [
+        "12 copy-paste automation blueprints (email triage, docs, scraping)",
+        "JSON schema & retry guardrail pack so LLM steps stop breaking",
+        "Visual flowchart workbook comparing Python, cron, and webhook triggers"
+      ],
+      "modules": [
+        { "title": "Decompose a Manual Workflow into Stages", "length": "15 min", "summary": "Separate deterministic code steps from steps that genuinely need an LLM." },
+        { "title": "Lock Outputs with Strict JSON Schemas", "length": "15 min", "summary": "Eliminate malformed responses using validation, repair loops, and fallback models." },
+        { "title": "Wire Input/Output Connectors", "length": "25 min", "summary": "Connect folders, CSVs, Gmail exports, and REST webhooks cleanly without bloat." },
+        { "title": "Cost Logging, Caching & Error Alerts", "length": "20 min", "summary": "Track every token spent, cache repeated runs, and fail loudly when APIs time out." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "playbook/Pipeline-Design-Manual.pdf",
+        "blueprints/12-starter-pipelines/ (Python + JSON)",
+        "schemas/strict-output-templates.json",
+        "workbooks/Automation-ROI-Sheet.xlsx",
+        "scripts/token-budget-logger.py"
+      ]
+    },
+    {
+      "id": "debugged",
+      "name": "Debugged",
+      "track": "AI & Automation",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Engineering",
+      "tagline": "A field manual for fixing AI-generated spaghetti code, race conditions, and silent production bugs fast.",
+      "format": "Visual Field Guide + Checklists",
+      "duration": "60-min sprint",
+      "priceInr": 699,
+      "priceUsd": 17,
+      "zipName": "Debugged-Field-Manual-v1.0.zip",
+      "zipSize": "26 MB",
+      "baseVotes": 49,
+      "deliverables": [
+        "28-page annotated bug-hunt playbook with real broken-vs-fixed diffs",
+        "Binary-search debugging protocol cards for frontend, backend, and SQL",
+        "10 runnable mini-bug sandboxes to sharpen root-cause instinct"
+      ],
+      "modules": [
+        { "title": "Reproduce Before Reading Code", "length": "12 min", "summary": "Write the smallest failing test case or curl command in under 3 minutes." },
+        { "title": "Bisecting State, Network & Async Bugs", "length": "18 min", "summary": "Trace data boundaries instead of guessing inside 400-line AI diffs." },
+        { "title": "Hardening AI-Written Pull Requests", "length": "15 min", "summary": "Spot swallowed errors, insecure defaults, and hallucinated library flags fast." },
+        { "title": "Post-Mortem Log Template", "length": "15 min", "summary": "Capture the fix once so the same class of bug never burns an evening twice." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "manual/Debugged-Visual-Field-Guide.pdf",
+        "sandboxes/10-broken-repos/ (JS, Python, SQL)",
+        "checklists/Root-Cause-Triage-Cards.pdf",
+        "templates/postmortem-log.md"
+      ]
+    },
+    {
+      "id": "codemotion-reels-kit",
+      "name": "CodeMotion Reels Kit",
+      "track": "AI & Automation",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Video Systems",
+      "tagline": "Ship crisp technical explainers, code walkthroughs, and motion reels straight from HTML/code—no Premiere timeline pain.",
+      "format": "Template Pack + Render Scripts",
+      "duration": "45-min setup + assets",
+      "priceInr": 899,
+      "priceUsd": 22,
+      "zipName": "CodeMotion-Reels-Kit-v1.0.zip",
+      "zipSize": "74 MB",
+      "baseVotes": 53,
+      "deliverables": [
+        "15 editable vertical (9:16) & landscape (16:9) code/diagram motion templates",
+        "One-command FFmpeg & headless export presets with synced audio cues",
+        "Typography, pacing, and caption safe-zone blueprint PDF"
+      ],
+      "modules": [
+        { "title": "Script & Beat-Grid Framing", "length": "10 min", "summary": "Structure a 45-second technical hook, diagram beat, and payoff without fluff." },
+        { "title": "Customize HTML Motion Templates", "length": "15 min", "summary": "Swap code snippets, terminal recordings, and chart numbers in plain JSON." },
+        { "title": "Audio Polish & Caption Timing", "length": "10 min", "summary": "Normalize voice levels, drop click/whoosh stems, and stay inside platform safe zones." },
+        { "title": "Batch Export Pipeline", "length": "10 min", "summary": "Render crisp 60fps MP4 clips locally using automated CLI presets." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "templates/vertical-9x16/ (9 templates)",
+        "templates/landscape-16x9/ (6 templates)",
+        "audio/subtle-ui-sfx-pack/ (24 WAV stems)",
+        "guide/Safe-Zones-and-Pacing.pdf",
+        "scripts/batch-export.sh & batch-export.ps1"
+      ]
+    },
+    {
+      "id": "intuition-first-math-ml",
+      "name": "Intuition First: Math & ML",
+      "track": "STEM & Exams",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Foundations",
+      "tagline": "See linear algebra, calculus, probability, and neural nets move before you memorize a single equation.",
+      "format": "Interactive HTML Labs + Visual PDF",
+      "duration": "2-hr visual atlas",
+      "priceInr": 699,
+      "priceUsd": 17,
+      "zipName": "Intuition-First-Math-ML-v1.0.zip",
+      "zipSize": "58 MB",
+      "baseVotes": 88,
+      "deliverables": [
+        "14 offline interactive sliders (eigenvectors, gradients, Bayes, attention)",
+        "44-page illustrated formula-to-geometry bridge PDF",
+        "Annotated Python/NumPy notebook matching every diagram line-by-line"
+      ],
+      "modules": [
+        { "title": "Linear Algebra as Moving Space", "length": "30 min", "summary": "Matrix multiplication, determinants, rank, and SVD shown as live grid warps." },
+        { "title": "Derivatives & Gradients Without Fear", "length": "25 min", "summary": "Partial derivatives, chain rule, and gradient descent bowls you can drag." },
+        { "title": "Probability, Distributions & Bayes", "length": "30 min", "summary": "Visual area models for variance, conditional odds, and maximum likelihood." },
+        { "title": "How Backprop & Attention Actually Work", "length": "35 min", "summary": "Trace a tiny 2-layer network and dot-product attention by hand and in NumPy." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "labs/14-interactive-visualizers/ (offline HTML/JS)",
+        "atlas/Math-to-ML-Visual-Atlas-44p.pdf",
+        "notebooks/01-to-04-intuition-numpy.ipynb",
+        "cheatsheets/ML-Formula-Map-A4.pdf"
+      ]
+    },
+    {
+      "id": "crackkit-exam-system",
+      "name": "CrackKit Exam System",
+      "track": "STEM & Exams",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "High-Stakes Prep",
+      "tagline": "An evidence-backed revision, mock-analysis, and error-log engine built for tough engineering and entrance exams.",
+      "format": "XLSX Tracker + Playbook + Templates",
+      "duration": "30-min setup + full cycle",
+      "priceInr": 499,
+      "priceUsd": 12,
+      "zipName": "CrackKit-Exam-System-v1.0.zip",
+      "zipSize": "18 MB",
+      "baseVotes": 71,
+      "deliverables": [
+        "Automated Mock-Test Error Autopsy spreadsheet (tracks silly vs concept gaps)",
+        "Spaced-revision syllabus planner with countdown buffer logic",
+        "Printable 7-day crunch & exam-hall composure playbook PDF"
+      ],
+      "modules": [
+        { "title": "High-Yield Syllabus Triage", "length": "10 min", "summary": "Rank topics by weightage vs. current accuracy using the 80/20 heatmap sheet." },
+        { "title": "The 15-Minute Mock Autopsy Loop", "length": "10 min", "summary": "Tag every lost mark into concept, trap, pacing, or arithmetic buckets." },
+        { "title": "Active Recall & Paper-Drilling Schedule", "length": "10 min", "summary": "Replace passive re-reading with timed sprints and review intervals." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "trackers/Mock-Error-Autopsy-Matrix.xlsx",
+        "trackers/Spaced-Revision-Planner.xlsx",
+        "playbook/CrackKit-Strategy-Guide-22p.pdf",
+        "printables/Exam-Week-Runbook-A4.pdf"
+      ]
+    },
+    {
+      "id": "studyos",
+      "name": "StudyOS",
+      "track": "STEM & Exams",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Knowledge Vault",
+      "tagline": "A plain-text Markdown study architecture that turns scattered lectures and PDFs into fast exam recall.",
+      "format": "Offline Vault Starter + Guide",
+      "duration": "25-min install",
+      "priceInr": 399,
+      "priceUsd": 9,
+      "zipName": "StudyOS-Vault-v1.0.zip",
+      "zipSize": "14 MB",
+      "baseVotes": 41,
+      "deliverables": [
+        "Ready-to-open Markdown/Obsidian vault with zero paid plugins required",
+        "Lecture-to-flashcard synthesis templates and weekly review dashboard",
+        "18-page visual guide on linking concepts instead of hoarding highlights"
+      ],
+      "modules": [
+        { "title": "Zero-Friction Folder Architecture", "length": "8 min", "summary": "A 4-folder layout that stays clean across semesters without taxonomy rabbit holes." },
+        { "title": "Atomic Concept Notes & Problem Logs", "length": "9 min", "summary": "Capture equations, edge cases, and worked derivations in 5-minute blocks." },
+        { "title": "Fast Review Before Quizzes & Finals", "length": "8 min", "summary": "Roll up weak tags into a single print-friendly crunch sheet automatically." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "vault/StudyOS-Starter-Vault/ (plain Markdown)",
+        "templates/lecture-note.md & error-card.md",
+        "guide/StudyOS-Visual-Setup-18p.pdf",
+        "flashcards/sample-anki-import.csv"
+      ]
+    },
+    {
+      "id": "slidecraft-for-builders",
+      "name": "SlideCraft for Builders",
+      "track": "STEM & Exams",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Technical Decks",
+      "tagline": "Turn dense research projects, capstones, and architecture reviews into sharp slides engineers respect.",
+      "format": "Deck System + Grid Diagrams",
+      "duration": "40-min guide + templates",
+      "priceInr": 599,
+      "priceUsd": 14,
+      "zipName": "SlideCraft-for-Builders-v1.0.zip",
+      "zipSize": "36 MB",
+      "baseVotes": 34,
+      "deliverables": [
+        "32 modular slide layouts (PPTX + HTML reveal-ready + PDF spec)",
+        "40 editable SVG architecture, pipeline, and benchmark chart blocks",
+        "Before-and-after teardown PDF fixing 10 real cluttered student decks"
+      ],
+      "modules": [
+        { "title": "One Claim Per Slide Structure", "length": "10 min", "summary": "Write action titles so busy graders and leads grasp your story in 30 seconds." },
+        { "title": "De-cluttering Tables & Benchmark Plots", "length": "15 min", "summary": "Highlight deltas cleanly and eliminate rainbow chart noise." },
+        { "title": "Architecture Diagrams & Demo Flow", "length": "15 min", "summary": "Walk through systems left-to-right with crisp visual hierarchy and backup slides." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "decks/SlideCraft-Editorial.pptx",
+        "decks/SlideCraft-DarkLab.pptx",
+        "assets/40-svg-diagram-blocks/",
+        "teardowns/10-Deck-Makeovers.pdf"
+      ]
+    },
+    {
+      "id": "silent-leverage",
+      "name": "Silent Leverage",
+      "track": "Career & Life OS",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Communication",
+      "tagline": "Written memos, crisp status updates, and calm meeting scripts that get you noticed without loud self-promotion.",
+      "format": "Playbook PDF + Script Library",
+      "duration": "50-min read & apply",
+      "priceInr": 599,
+      "priceUsd": 14,
+      "zipName": "Silent-Leverage-v1.0.zip",
+      "zipSize": "12 MB",
+      "baseVotes": 39,
+      "deliverables": [
+        "28-page field guide on high-signal async writing and upward clarity",
+        "22 plug-in memo, handoff, raise-ask, and pushback message templates",
+        "Personal brag-doc & quarterly impact log (Markdown + XLSX)"
+      ],
+      "modules": [
+        { "title": "Write Updates Busy People Actually Read", "length": "15 min", "summary": "BLUF structure, risk flagging, and decision-needed framing in five lines." },
+        { "title": "Pushing Back & Setting Boundaries", "length": "15 min", "summary": "Trade-off scripts for scope creep, tight deadlines, and unrealistic asks." },
+        { "title": "Compound Proof Without Posting Daily", "length": "20 min", "summary": "Log shipped outcomes weekly so performance reviews write themselves." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "guide/Silent-Leverage-Playbook-28p.pdf",
+        "templates/22-work-scripts.md",
+        "tracker/Quarterly-Impact-Log.xlsx",
+        "cheatsheets/BLUF-Memo-Card.pdf"
+      ]
+    },
+    {
+      "id": "first-paycheck-os",
+      "name": "First Paycheck OS",
+      "track": "Career & Life OS",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Personal Finance",
+      "tagline": "Zero-jargon money setup for your first job or freelance income: taxes, buffers, SIPs, and anti-lifestyle-creep rules.",
+      "format": "Spreadsheets + Visual Playbook",
+      "duration": "45-min money setup",
+      "priceInr": 499,
+      "priceUsd": 12,
+      "zipName": "First-Paycheck-OS-v1.0.zip",
+      "zipSize": "15 MB",
+      "baseVotes": 57,
+      "deliverables": [
+        "Automated Payday Split & Net-Worth Excel workbook (INR & USD tabs)",
+        "Subscription audit & emergency-fund runway calculator",
+        "24-page no-hype money manual covering insurance, taxes, and index basics"
+      ],
+      "modules": [
+        { "title": "The 3-Account Automation Pipe", "length": "15 min", "summary": "Route fixed bills, guilt-free spend, and savings on payday with zero budgeting fatigue." },
+        { "title": "Debt, Credit Cards & Hidden Fees", "length": "15 min", "summary": "Build credit cleanly, spot recurring leaks, and understand effective interest cost." },
+        { "title": "First-5-Years Safety & Index Floor", "length": "15 min", "summary": "Emergency runway sizing, term/health checklist, and calm recurring investing rules." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "sheets/First-Paycheck-OS-INR-USD.xlsx",
+        "sheets/Subscription-Leak-Audit.xlsx",
+        "guide/First-Paycheck-Manual-24p.pdf",
+        "checklists/Payday-Setup-One-Pager.pdf"
+      ]
+    },
+    {
+      "id": "dopamine-detox-lab",
+      "name": "Dopamine Detox Lab",
+      "track": "Career & Life OS",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Focus Protocol",
+      "tagline": "A practical 14-day friction-design lab to kill doomscrolling and restore two clean deep-work hours a day.",
+      "format": "Workbook PDF + Configs + Log",
+      "duration": "14-day sprint protocol",
+      "priceInr": 399,
+      "priceUsd": 9,
+      "zipName": "Dopamine-Detox-Lab-v1.0.zip",
+      "zipSize": "11 MB",
+      "baseVotes": 46,
+      "deliverables": [
+        "14-day friction-reset workbook (phone layout, notification triage, sleep buffer)",
+        "Desktop hosts-file & browser distraction-blocker starter configs",
+        "Printable analog deep-work timeblock sheet & cue-swap matrix"
+      ],
+      "modules": [
+        { "title": "Audit Your Default Attention Loops", "length": "10 min", "summary": "Map trigger times, boredom cues, and the exact apps eating focus blocks." },
+        { "title": "Environment Rewiring Over Willpower", "length": "15 min", "summary": "Greyscale schedules, dock pruning, and physical phone parking zones." },
+        { "title": "Rebuilding Deep-Work Stamina", "length": "15 min", "summary": "Step up cleanly from 25-minute bursts to protected 90-minute maker blocks." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "workbook/14-Day-Reset-Lab-26p.pdf",
+        "configs/hosts-focus-blocklist.txt",
+        "configs/browser-filter-rules.txt",
+        "printables/Daily-Focus-Cards-A4.pdf"
+      ]
+    },
+    {
+      "id": "hireable",
+      "name": "Hireable",
+      "track": "Career & Life OS",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Job Search",
+      "tagline": "Fix weak resumes, turn toy projects into proof-of-work case studies, and run a disciplined outbound search.",
+      "format": "Templates + Portfolio Blueprints",
+      "duration": "60-min overhaul kit",
+      "priceInr": 699,
+      "priceUsd": 17,
+      "zipName": "Hireable-Kit-v1.0.zip",
+      "zipSize": "22 MB",
+      "baseVotes": 79,
+      "deliverables": [
+        "4 clean ATS-safe single-column resume templates (Typst, LaTeX, DOCX)",
+        "Annotated rewrite bank turning vague bullets into measured engineering impact",
+        "Application pipeline tracker + cold-DM / referral outreach scripts"
+      ],
+      "modules": [
+        { "title": "Cut Resume Noise in One Pass", "length": "15 min", "summary": "Fix hierarchy, margins, and verb precision so recruiters scan strengths in 8 seconds." },
+        { "title": "README & Case-Study Proof of Work", "length": "20 min", "summary": "Upgrade GitHub repos with architecture notes, metrics, and 30-second GIFs." },
+        { "title": "Direct Outreach & Interview Prep Sheet", "length": "25 min", "summary": "Send concise hiring-manager notes and track follow-ups cleanly without spreadsheets chaos." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "resumes/ats-clean.docx, .tex, .typ",
+        "guide/Hireable-Rewrite-Bank-30p.pdf",
+        "templates/project-readme-blueprint.md",
+        "tracker/Job-Pipeline-Sheet.xlsx",
+        "scripts/cold-outreach-notes.md"
+      ]
+    },
+    {
+      "id": "apex-simlab",
+      "name": "Apex SimLab",
+      "track": "Maker & Gaming",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Sim Racing",
+      "tagline": "Telemetry-backed braking, trail-braking, and car-setup guide to shave seconds cleanly without random guesswork.",
+      "format": "Visual Manual + Setup Sheets",
+      "duration": "60-min track lab",
+      "priceInr": 799,
+      "priceUsd": 19,
+      "zipName": "Apex-SimLab-v1.0.zip",
+      "zipSize": "41 MB",
+      "baseVotes": 32,
+      "deliverables": [
+        "Illustrated braking, weight-transfer, and tire-temp playbook PDF",
+        "Interactive setup-symptom decision chart (understeer/oversteer fixes)",
+        "Lap-delta & stint comparison spreadsheet template"
+      ],
+      "modules": [
+        { "title": "Reading Braking & Throttle Traces", "length": "20 min", "summary": "Spot early lifts, ABS overuse, and delayed throttle pickups in 2 minutes." },
+        { "title": "Trail Braking & Rotation Mechanics", "length": "20 min", "summary": "Control pitch balance through entry, apex, and exit phase by phase." },
+        { "title": "Minimalist Car Setup Triage", "length": "20 min", "summary": "Adjust brake bias, ARB, and wing strictly from measured driver complaints." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "manual/Apex-SimLab-Telemetry-Guide-32p.pdf",
+        "charts/Setup-Symptom-Decision-Tree.pdf",
+        "sheets/Lap-Delta-Stint-Log.xlsx",
+        "reference/fov-and-pedal-calibration.md"
+      ]
+    },
+    {
+      "id": "rankup-lab",
+      "name": "RankUp Lab",
+      "track": "Maker & Gaming",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "Competitive FPS",
+      "tagline": "Structured VOD-review checklists, warm-up micro-drills, and comms discipline instead of tilting through 6-hour queues.",
+      "format": "Drill Pack + Review Sheet",
+      "duration": "15-min daily routine",
+      "priceInr": 499,
+      "priceUsd": 12,
+      "zipName": "RankUp-Lab-v1.0.zip",
+      "zipSize": "19 MB",
+      "baseVotes": 28,
+      "deliverables": [
+        "3 focused 15-minute warm-up playlists (tracking, flicks, crosshair discipline)",
+        "Death-cause VOD review log (positioning vs timing vs mechanics)",
+        "Sensitivity, polling-rate, and low-latency display setup checklist"
+      ],
+      "modules": [
+        { "title": "Fix Input & Frame-Time Consistency", "length": "10 min", "summary": "Dial in eDPI, frame caps, and monitor overdrive so muscle memory sticks." },
+        { "title": "The 5-Death VOD Review Method", "length": "15 min", "summary": "Review one match in 12 minutes to fix your highest-frequency mistake." },
+        { "title": "Low-Tilt Queue & Comms Rules", "length": "10 min", "summary": "Crisp 3-word callouts and stop-loss rules that preserve win rate." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "drills/3-Warmup-Routines-Guide.pdf",
+        "tracker/Death-Cause-VOD-Log.xlsx",
+        "cheatsheets/Latency-and-DPI-Checklist.pdf",
+        "cards/Callout-and-Reset-Card.pdf"
+      ]
+    },
+    {
+      "id": "pocket-cad",
+      "name": "Pocket CAD",
+      "track": "Maker & Gaming",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "3D & Hardware",
+      "tagline": "Go from caliper measurement to watertight, 3D-printable enclosures, brackets, and threads in a single weekend.",
+      "format": "Micro-Course + Starter Parts",
+      "duration": "80-min maker build",
+      "priceInr": 799,
+      "priceUsd": 19,
+      "zipName": "Pocket-CAD-v1.0.zip",
+      "zipSize": "52 MB",
+      "baseVotes": 44,
+      "deliverables": [
+        "Tolerance & clearance chart PDF (press-fit, slip-fit, heat-set inserts, snap tabs)",
+        "8 parametric starter project files (enclosures, desk hooks, cable combs)",
+        "Pre-export print-strength & slicer orientation visual guide"
+      ],
+      "modules": [
+        { "title": "Constraint-First Sketching", "length": "20 min", "summary": "Design parts that survive dimension changes without exploding fillets." },
+        { "title": "Real-World Tolerances & Fasteners", "length": "20 min", "summary": "Exact wall thickness, M3/M4 clearances, and brass insert pocket specs." },
+        { "title": "Print Orientation & Support Avoidance", "length": "20 min", "summary": "Design chamfers and split shells so parts come off the bed strong and clean." },
+        { "title": "Exporting STEP, 3MF & Clean Drawings", "length": "20 min", "summary": "Package shop-ready files and avoid low-poly STL export artifacts." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "guide/Pocket-CAD-Field-Manual-34p.pdf",
+        "charts/FDM-Tolerance-Matrix-A4.pdf",
+        "models/8-parametric-starters/ (STEP + 3MF + STL)",
+        "checklists/Pre-Print-Checklist.pdf"
+      ]
+    },
+    {
+      "id": "cleanframe",
+      "name": "CleanFrame",
+      "track": "Maker & Gaming",
+      "status": "waitlist",
+      "featured": false,
+      "badge": "PC Performance",
+      "tagline": "Strip Windows bloat, calm thermals, fix micro-stutters, and build a clean backup workflow without sketchy optimizer tools.",
+      "format": "Manual + Safe PowerShell Audit",
+      "duration": "35-min tune-up",
+      "priceInr": 399,
+      "priceUsd": 9,
+      "zipName": "CleanFrame-Tuneup-v1.0.zip",
+      "zipSize": "14 MB",
+      "baseVotes": 62,
+      "deliverables": [
+        "Transparent, commented audit & debloat checklist (zero black-box .exe tools)",
+        "Thermal/fan-curve, undervolt safety, and frame-pacing guide PDF",
+        "Clean reinstall & automated winget/backup restore script template"
+      ],
+      "modules": [
+        { "title": "Baseline Before Changing a Setting", "length": "8 min", "summary": "Log idle RAM, boot tasks, temperatures, and 1% low frame times safely." },
+        { "title": "Safe Startup, Services & Telemetry Trim", "length": "12 min", "summary": "Revertible tweaks only—keep updates, Defender, and sleep states reliable." },
+        { "title": "Driver Hygiene, Thermals & Reinstall Script", "length": "15 min", "summary": "Use clean GPU installs, sensible curves, and a 10-minute fresh-PC bootstrap." }
+      ],
+      "zipContents": [
+        "00-START-HERE.html",
+        "guide/CleanFrame-PC-Manual-24p.pdf",
+        "scripts/audit-system-readonly.ps1",
+        "scripts/winget-fresh-bootstrap-template.ps1",
+        "checklists/Thermals-and-FramePacing-Card.pdf"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I receive files?",
+      "answer": "Right after checkout you get an instant download link plus an email receipt pointing to one clean `.zip` archive. Unzip it anywhere on your computer and double-click `00-START-HERE.html`—no account creation, no course portal login, no DRM expiry."
+    },
+    {
+      "question": "Will this run on my laptop?",
+      "answer": "Every ZeroFluff micro-course, PDF playbook, and Excel matrix runs offline on any normal Windows, macOS, or Linux laptop. For ZeroRent AI specifically, even an 8 GB RAM machine can run compact 3B–4B local models for offline summaries and writing; 16 GB+ unlocks coding and document search comfortably. Check the free 2026 Hardware-to-Model Cheat Sheet above before buying."
+    },
+    {
+      "question": "UPI vs. International payment?",
+      "answer": "Paying from India? Use **Buy with UPI — ₹799** for instant UPI, GPay, PhonePe, Paytm, or domestic card checkout with zero foreign-currency markup. Outside India? Use **International Card — $19** for cards, Apple Pay, or Google Pay. Both checkout links unlock the exact same `.zip` bundle and lifetime updates."
+    },
+    {
+      "question": "Refund policy.",
+      "answer": "If you buy ZeroRent AI and find it genuinely doesn't deliver what's listed on this page, email us within 7 days with your order ID and a one-line reason—we'll refund it promptly, no awkward quiz. Waitlist products cost ₹0 / $0 until shipped; voting never charges your card."
+    }
+  ]
+}

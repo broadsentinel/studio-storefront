@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZeroFluff — Buy-Once Systems, Visual Micro-Courses &amp; Toolkits</title>
+  <meta name="description" content="No 12-hour courses. No monthly rent. Practical systems, visual micro-courses, and toolkits you buy once and use for years.">
+  <meta name="theme-color" content="#F5F4EF">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111214'/%3E%3Cpath d='M7 9h18v4L13 21h12v4H7v-4l12-8H7z' fill='%23F5F4EF'/%3E%3Crect x='21' y='21' width='4' height='4' fill='%23FF4D1C'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Persistent Architectural Header -->
+  <header class="site-header" id="site-header">
+    <div class="shell header-inner">
+      <a class="brand-mark" href="#top" aria-label="ZeroFluff Home">
+        <svg class="brand-glyph" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="0.75" y="0.75" width="22.5" height="22.5" fill="#111214" stroke="#111214" stroke-width="1.5"/>
+          <path d="M5.5 6.5h13v2.8L9.6 15.2h8.9V18h-13v-2.8l8.9-5.9H5.5z" fill="#F5F4EF"/>
+          <rect x="15.7" y="15.2" width="2.8" height="2.8" fill="#FF4D1C"/>
+        </svg>
+        <span class="brand-name">ZeroFluff</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#flagship">Flagship</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#cheatsheet">Free Cheat Sheet</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="currency-switch" role="group" aria-label="Display currency">
+          <span class="currency-thumb" aria-hidden="true"></span>
+          <button type="button" class="currency-btn is-active" data-currency="INR" aria-pressed="true">₹ INR</button>
+          <button type="button" class="currency-btn" data-currency="USD" aria-pressed="false">$ USD</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-toggle-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="shell mobile-menu-nav" aria-label="Mobile navigation">
+        <a href="#flagship">Flagship</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#cheatsheet">Free Cheat Sheet</a>
+        <a href="#faq">FAQ</a>
+        <div class="mobile-menu-currency">
+          <span class="mono-label">Pricing Currency</span>
+          <div class="currency-switch currency-switch--mobile" role="group" aria-label="Mobile display currency">
+            <span class="currency-thumb" aria-hidden="true"></span>
+            <button type="button" class="currency-btn is-active" data-currency="INR" aria-pressed="true">₹ INR</button>
+            <button type="button" class="currency-btn" data-currency="USD" aria-pressed="false">$ USD</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="hero-section" id="top">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-headline">Stop paying monthly rent for tools and fluff courses.</h1>
+          <p class="hero-subhead" id="hero-tagline">No 12-hour courses. No monthly rent. Practical systems, visual micro-courses, and toolkits you buy once and use for years.</p>
+
+          <div class="hero-actions">
+            <a href="#flagship" class="btn btn-signal" id="hero-primary-cta">
+              <span>Get ZeroRent AI (<span data-flagship-price>₹799</span>)</span>
+            </a>
+            <a href="#catalog" class="btn btn-outline">
+              Browse all 4 tracks
+            </a>
+          </div>
+        </div>
+
+        <aside class="studio-ledger" aria-label="Studio release summary">
+          <div class="ledger-header">
+            <span class="mono-spec">Studio Ledger</span>
+            <span class="status-pill status-pill--live">
+              <span class="live-dot" aria-hidden="true"></span>
+              v1.0 Live
+            </span>
+          </div>
+          <dl class="ledger-rows" id="studio-ledger-rows">
+            <div class="ledger-row">
+              <dt>Flagship kit</dt>
+              <dd>ZeroRent AI</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Total systems</dt>
+              <dd id="ledger-total-count">16</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Live / Waitlist</dt>
+              <dd><span id="ledger-live-count">1</span> live / <span id="ledger-waitlist-count">15</span> voting</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Delivery format</dt>
+              <dd>Offline ZIP</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Billing model</dt>
+              <dd>One-time only</dd>
+            </div>
+          </dl>
+          <a class="ledger-jump" href="#calculator">Estimate your annual rent below</a>
+        </aside>
+      </div>
+
+      <div class="trust-strip-band">
+        <div class="shell trust-strip">
+          <span>One-Time Payment</span>
+          <span class="trust-bullet" aria-hidden="true">&bull;</span>
+          <span>Instant Download</span>
+          <span class="trust-bullet" aria-hidden="true">&bull;</span>
+          <span>Works Offline</span>
+          <span class="trust-bullet" aria-hidden="true">&bull;</span>
+          <span>Lifetime Updates</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Subscription-Burn Calculator -->
+    <section class="calc-section" id="calculator" aria-labelledby="calc-heading">
+      <div class="shell">
+        <div class="section-bar">
+          <div>
+            <h2 class="section-title" id="calc-heading">Subscription-Burn Calculator</h2>
+            <p class="section-intro">Toggle the recurring tools you currently pay for to see your yearly cash leak versus one copy of ZeroRent AI.</p>
+          </div>
+          <div class="calc-quick-actions">
+            <button type="button" class="link-control" id="calc-select-all">Select all 6</button>
+            <button type="button" class="link-control" id="calc-clear-all">Clear</button>
+          </div>
+        </div>
+
+        <div class="calc-frame">
+          <div class="calc-inputs-pane">
+            <div class="pane-head">
+              <span class="mono-spec">Monthly Subscriptions</span>
+              <span class="mono-spec pane-head-meta" id="calc-selected-count">3 selected</span>
+            </div>
+            <div class="sub-list" id="subscription-list" role="group" aria-label="Toggle monthly subscriptions">
+              <!-- Populated dynamically from products.json -->
+            </div>
+            <p class="calc-note" id="calc-rate-note">USD to INR estimates use ~₹85/USD (excludes local GST/FX fees).</p>
+          </div>
+
+          <div class="calc-output-pane" aria-live="polite">
+            <div class="pane-head">
+              <span class="mono-spec">12-Month Cost Comparison</span>
+              <span class="mono-spec pane-head-meta" id="calc-monthly-rate">₹5,100/mo burn</span>
+            </div>
+
+            <div class="calc-metric-group">
+              <div class="metric-row">
+                <span class="metric-label">Annual Money Burned</span>
+                <span class="metric-value metric-value--burn" id="calc-annual-burn">₹61,200</span>
+              </div>
+              <div class="meter-track" aria-hidden="true">
+                <div class="meter-fill meter-fill--burn" id="meter-burn"></div>
+              </div>
+            </div>
+
+            <div class="calc-metric-group">
+              <div class="metric-row">
+                <span class="metric-label">ZeroRent AI One-Time Cost</span>
+                <span class="metric-value metric-value--once" id="calc-zerorent-cost">₹799</span>
+              </div>
+              <div class="meter-track" aria-hidden="true">
+                <div class="meter-fill meter-fill--once" id="meter-once"></div>
+              </div>
+            </div>
+
+            <div class="calc-savings-box">
+              <div>
+                <span class="mono-spec savings-label">Net Yearly Savings</span>
+                <div class="savings-figure" id="calc-net-savings">₹60,401</div>
+                <p class="savings-payback" id="calc-payback">Breaks even in about 5 days of canceled rent.</p>
+              </div>
+              <a href="#flagship" class="btn btn-signal btn-compact" id="calc-cta">
+                <span>Lock in <span data-flagship-price>₹799</span> once</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured Flagship Spotlight — ZeroRent AI (LIVE) -->
+    <section class="flagship-section" id="flagship" aria-labelledby="flagship-heading">
+      <div class="shell">
+        <div class="section-bar">
+          <div>
+            <h2 class="section-title" id="flagship-heading">Featured Flagship Release</h2>
+            <p class="section-intro">Available now for instant offline download. Built for builders, students, and freelancers done renting AI.</p>
+          </div>
+          <span class="status-pill status-pill--live status-pill--lg">
+            <span class="live-dot" aria-hidden="true"></span>
+            LIVE NOW
+          </span>
+        </div>
+
+        <div id="flagship-mount">
+          <!-- Dynamically rendered from products.json -->
+          <div class="data-loading" role="status">Loading ZeroRent AI release dossier...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Full ZeroFluff Catalog -->
+    <section class="catalog-section" id="catalog" aria-labelledby="catalog-heading">
+      <div class="shell">
+        <div class="catalog-header">
+          <div>
+            <h2 class="section-title" id="catalog-heading">Full ZeroFluff Catalog</h2>
+            <p class="section-intro">Four focused tracks. Open any dossier to inspect its module outline, <code>.zip</code> manifest, and vote on what ships next.</p>
+          </div>
+          <div class="catalog-summary mono-spec" id="catalog-count-label">Showing 16 of 16 systems</div>
+        </div>
+
+        <div class="track-filters" id="track-filters" role="tablist" aria-label="Filter catalog by track">
+          <!-- Filter pills populated dynamically from products.json -->
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid">
+          <!-- Product cards populated dynamically from products.json -->
+          <div class="data-loading" role="status">Loading catalog...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Free Lead Magnet Section -->
+    <section class="lead-section" id="cheatsheet" aria-labelledby="lead-heading">
+      <div class="shell">
+        <div class="lead-box" id="lead-mount">
+          <!-- Dynamically populated from products.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Zero-BS FAQ -->
+    <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="shell faq-grid">
+        <div class="faq-aside">
+          <h2 class="section-title" id="faq-heading">Zero-BS FAQ</h2>
+          <p class="section-intro">Plain answers before you spend a single rupee or dollar. No upsell funnels, no lock-in portals.</p>
+        </div>
+        <div class="faq-list" id="faq-list">
+          <!-- Populated dynamically from products.json -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Architectural Footer -->
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <a class="brand-mark" href="#top">
+          <svg class="brand-glyph" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect x="0.75" y="0.75" width="22.5" height="22.5" fill="#111214" stroke="#111214" stroke-width="1.5"/>
+            <path d="M5.5 6.5h13v2.8L9.6 15.2h8.9V18h-13v-2.8l8.9-5.9H5.5z" fill="#F5F4EF"/>
+            <rect x="15.7" y="15.2" width="2.8" height="2.8" fill="#FF4D1C"/>
+          </svg>
+          <span class="brand-name">ZeroFluff</span>
+        </a>
+        <p class="footer-tagline">Practical systems, visual micro-courses, and toolkits you buy once and use for years.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#flagship">Flagship</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#cheatsheet">Free Cheat Sheet</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="footer-meta">
+        <span class="mono-spec">Pure static build &middot; Single JSON source</span>
+        <span class="mono-spec">&copy; 2026 ZeroFluff Studio</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="product-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <div class="modal-topbar">
+        <div class="modal-badges" id="modal-badges"></div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close product dossier">
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+            <path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <!-- Dynamically rendered per selected product -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Live feedback toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
