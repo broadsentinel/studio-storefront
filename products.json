@@ -11,7 +11,7 @@
       "priceInr": 0,
       "priceUsd": 0,
       "ctaLabel": "Download Free Cheat Sheet",
-      "url": "REPLACE_WITH_FREE_LEAD_URL",
+      "url": "https://zerofluff.gumroad.com/l/zerorent-cheatsheet",
       "sampleRows": [
         { "hardware": "8 GB RAM (CPU / iGPU)", "tier": "Light Daily", "model": "3B–4B Q4_K_M", "useCase": "Summaries, drafts, offline chat" },
         { "hardware": "16 GB Unified / RAM", "tier": "Sweet Spot", "model": "7B–14B Q4_K_M", "useCase": "Coding, RAG docs, local agents" },
@@ -42,50 +42,49 @@
       "status": "live",
       "featured": true,
       "badge": "Flagship Release v1.0",
-      "tagline": "Replace recurring AI subscriptions with a fast, private, offline AI stack tuned to the laptop you already own.",
-      "format": "Offline HTML Course + PDF + XLSX + Configs",
-      "duration": "90-min hands-on build",
+      "tagline": "Replace $40–$140/mo (₹3,500–₹12,000/mo) in recurring AI subscriptions with one practical, private local + free-tier stack tuned to your laptop.",
+      "format": "Offline HTML Course + 26p PDF + 3-Tab XLSX + Configs",
+      "duration": "7 modules (~109 min)",
       "priceInr": 799,
       "priceUsd": 19,
-      "zipName": "ZeroRent-AI-v1.0.zip",
-      "zipSize": "48 MB",
+      "zipName": "zerorent-ai-v1.0.zip",
+      "zipSize": "196 KB",
       "baseVotes": 0,
       "checkout": {
         "inrUrl": "REPLACE_WITH_INR_CHECKOUT",
-        "usdUrl": "REPLACE_WITH_USD_CHECKOUT",
+        "usdUrl": "https://zerofluff.gumroad.com/l/zerorent-ai",
         "inrLabel": "Buy with UPI",
         "usdLabel": "International Card"
       },
       "deliverables": [
-        "Offline interactive micro-course (runs in any browser, no login)",
-        "35-page visual playbook PDF with RAM/VRAM selection flowcharts",
-        "Hardware & Savings Excel Matrix + plug-and-play config pack"
+        "7-module offline interactive course with built-in VRAM & Model Fit Recommender",
+        "26-page visual playbook PDF (7 diagrams + 15-error troubleshooting vault)",
+        "3-tab Excel savings & hardware matrix + GEMINI/Cline/MCP starter configs"
       ],
       "spotlightComponents": [
-        { "code": "01", "file": "course/index.html", "title": "Offline Interactive Course", "detail": "Step-by-step setup labs with copyable terminal commands and visual checks." },
-        { "code": "02", "file": "ZeroRent-Playbook-35p.pdf", "title": "35-Page Visual Playbook PDF", "detail": "Quantization, context windows, local RAG, and subscription cutover maps." },
-        { "code": "03", "file": "Hardware-Savings-Matrix.xlsx", "title": "Hardware & Savings Excel Matrix", "detail": "Plug in your laptop specs and current bills to get exact model recommendations." },
-        { "code": "04", "file": "configs/", "title": "Plug-and-Play Config Pack", "detail": "Pre-tuned Modelfiles, IDE local-endpoint JSONs, and offline voice presets." }
+        { "code": "01", "file": "course/index.html", "title": "Offline Interactive Course", "detail": "7 modules, Copy buttons, localStorage checkboxes, error search & VRAM recommender." },
+        { "code": "02", "file": "ZeroRent-AI-Playbook.pdf", "title": "26-Page Visual Playbook PDF", "detail": "7 custom architecture diagrams, quantization guide & 15-error troubleshooting vault." },
+        { "code": "03", "file": "ZeroRent-Savings-and-Hardware-Matrix.xlsx", "title": "3-Tab Savings & Hardware Matrix", "detail": "Live USD/INR formulas, embedded chart, hardware fit tester & Readiness Gate." },
+        { "code": "04", "file": "starter-configs/", "title": "Plug-and-Play Config Pack", "detail": "GEMINI rules, Cline LM Studio JSON, MCP starter & verify-stack (.bat / .sh)." }
       ],
       "modules": [
-        { "title": "Audit Your Monthly AI Rent", "length": "10 min", "summary": "Identify which subscriptions can move local today and which tasks stay on free/pay-as-you-go APIs." },
-        { "title": "Match Models to Your Actual Hardware", "length": "15 min", "summary": "Read RAM bandwidth, VRAM ceilings, and Q4/Q5 quantization without buying a new GPU." },
-        { "title": "Install Your Core Offline Engine", "length": "20 min", "summary": "Set up a clean single-command local runtime on Windows, macOS, or Linux with zero clutter." },
-        { "title": "Wire Local Coding & Writing Assistants", "length": "20 min", "summary": "Connect VS Code autocomplete, chat, and inline diffs directly to your offline endpoint." },
-        { "title": "Private PDF & Notes Search (Local RAG)", "length": "15 min", "summary": "Chat with textbooks, contracts, and local folders with zero cloud uploads." },
-        { "title": "Bonus: Offline Voice & Maintenance Script", "length": "10 min", "summary": "Speech-to-text dictation presets and a one-line updater so models stay current." }
+        { "title": "The Subscription Audit & ZeroRent Architecture", "length": "10 min", "summary": "Sort every recurring AI bill into Local ($0), Free Tier ($0), or Metered API pennies before canceling." },
+        { "title": "Hardware & VRAM Reality Check [4GB / 8GB / 16GB / 24GB+]", "length": "12 min", "summary": "Measure dedicated VRAM vs. Shared Memory fiction, calculate KV cache overhead, and pick fast models." },
+        { "title": "Local Brain Setup: LM Studio + Ollama + Quantization Guide", "length": "18 min", "summary": "Run verified OpenAI-compatible servers on ports 1234/11434 with Q4_K_M and q8_0 KV cache." },
+        { "title": "Private PDF & Notes Research Engine (AnythingLLM)", "length": "15 min", "summary": "Zero-cloud RAG over textbooks and contracts with citation-locked Query mode and OCR fixes." },
+        { "title": "Zero-Limit Coding Agents: Free Antigravity + VS Code / Cline", "length": "18 min", "summary": "Replace Cursor Pro with a two-lane coding workflow, .clineignore hygiene, and loop fixes." },
+        { "title": "Local Voice, Transcription & Media Stack", "length": "16 min", "summary": "Replace ElevenLabs and paid caption apps using Kokoro-82M, edge-tts, faster-whisper, and FFmpeg." },
+        { "title": "n8n Automation, MCP & 15-Error Troubleshooting Vault", "length": "20 min", "summary": "Fix Docker host.docker.internal, ECONNREFUSED, missing /v1, CUDA fallback, Windows PATH, and 10 more." }
       ],
       "zipContents": [
-        "00-START-HERE.html",
-        "course/index.html + assets/ (fully offline, zero CDN calls)",
-        "playbook/ZeroRent-AI-Visual-Playbook-35p.pdf",
-        "calculator/Hardware-and-Savings-Matrix.xlsx",
-        "configs/ollama-modelfiles/ (coding, writing, fast-chat)",
-        "configs/vscode-continue-template.json",
-        "configs/whisper-local-dictation.md",
-        "cheatsheets/2026-Hardware-to-Model-Sheet.pdf",
-        "scripts/update-models.ps1 & update-models.sh",
-        "CHANGELOG-v1.0.txt"
+        "course/index.html (self-contained 7-module reader + VRAM Recommender)",
+        "ZeroRent-AI-Playbook.pdf (26 pages, 7 diagrams, 15-error quick ref)",
+        "ZeroRent-Savings-and-Hardware-Matrix.xlsx (3 tabs, 98 live formulas + chart)",
+        "starter-configs/GEMINI-starter.md",
+        "starter-configs/cline-lmstudio-config.json",
+        "starter-configs/mcp-starter-config.json",
+        "starter-configs/verify-stack.bat (Windows diagnostics)",
+        "starter-configs/verify-stack.sh (macOS / Linux diagnostics)"
       ]
     },
     {
